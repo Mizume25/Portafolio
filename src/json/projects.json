@@ -24,10 +24,33 @@
             "assets/screen/SPA/Pagina3.webp",
             "assets/screen/SPA/Pagina4_.webp"
         ]
-    },
+    }, {
+        "name": "Sg-Store",
+        "status": "Activo",
+        "desc": "Sistema Back office creado con Laravel. Para la prueba técncia solicitada en Studiogenesis",
+        "stack": [
+            "Laravel 11",
+            "Api Rest",
+            "Bootstrap"
+        ],
+        "stack_logos": [
+            "laravel-logo.png",
+            "bootstrap.png",
+            "MariaDB-logo.png"
+
+        ],
+        "screenshots": [
+            "assets/screen/backoffice/Pagina.webp",
+            "assets/screen/backoffice/Pagina2.webp",
+            "assets/screen/backoffice/Pagina3.webp",
+            "assets/screen/backoffice/Pagina4.webp"
+        ]
+    }
+    
+    ,
     {
         "name": "NextBase",
-        "status": "En desarrollo",
+        "status": "Archivado",
         "desc": "Exploración activa del stack Next.js con Supabase como backend-as-a-service. SSR, rutas de API y autenticación en la nube.",
         "stack": [
             "Next.js",
