@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --bg-header: linear-gradient(
+    to bottom,
+    #ffffff 0%,
+    #ffffff 15%,
+    #fafbff 30%,
+    #f5f7ff 42%,
+    #f0f3ff 50%,
+    #fff8ef 62%,
+    #fff3e3 75%,
+    #ffedd6 88%,
+    #ffeed7 100%
+  );
+}
+
+:root.dark {
+  --bg-header: linear-gradient(
+    to bottom,
+    #001b6b 0%,
+    #082477 15%,
+    #112a75 30%,
+    #172f79 42%,
+    #22377c 50%,
+    #2a3c77 62%,
+    #344479 75%,
+    #2b375e 88%,
+    #333d5e 100%
+  );
+}
