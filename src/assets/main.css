@@ -1,6 +1,16 @@
+@import 'tailwindcss';
+
+* {
+  font-family: 'Lexend', sans-serif;
+  box-sizing: border-box;
+}
+
 body {
-  margin: 0;
-  padding: 0;
+  background-color: #ffffff;
+}
+
+.dark body {
+  background-color: #001b6b;
 }
 
 html {
@@ -8,31 +18,108 @@ html {
 }
 
 :root {
-  --bg-header: linear-gradient(
-    to bottom,
-    #ffffff 0%,
-    #ffffff 15%,
-    #fafbff 30%,
-    #f5f7ff 42%,
-    #f0f3ff 50%,
-    #fff8ef 62%,
-    #fff3e3 75%,
-    #ffedd6 88%,
-    #ffeed7 100%
-  );
+  --bg-header: linear-gradient(to bottom, #fff4e6 0%, #ffd9a0 50%, #ffc67b 100%);
+
+  --nav-items: #fdcc88;
+  --nav-text: black;
+
+  --bg-card: #be945b;
 }
 
 :root.dark {
-  --bg-header: linear-gradient(
-    to bottom,
-    #001b6b 0%,
-    #082477 15%,
-    #112a75 30%,
-    #172f79 42%,
-    #22377c 50%,
-    #2a3c77 62%,
-    #344479 75%,
-    #2b375e 88%,
-    #333d5e 100%
-  );
+  --bg-header: linear-gradient(to bottom, #2a3560 0%, #33406e 50%, #3c4a78 100%);
+
+  --nav-items: #5d70b8;
+  --nav-text: white;
+  --bg-card: #8ca5f8;
+}
+
+/** Clases Compartidas **/
+.logo-float {
+  position: absolute;
+  object-fit: contain;
+  opacity: 0.25;
+  cursor: pointer;
+  border-radius: 10%;
+  animation: floatUp 4s ease-in-out infinite;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.logo-float:hover {
+  opacity: 0.85;
+  filter: var(--logo-hover-filter);
+}
+
+.logo-float:nth-child(1) {
+  top: 15%;
+  left: 55%;
+  animation-delay: 0s;
+}
+.logo-float:nth-child(2) {
+  top: 25%;
+  left: 50%;
+  animation-delay: 0.4s;
+}
+.logo-float:nth-child(3) {
+  top: 20%;
+  left: 62%;
+  animation-delay: 0.8s;
+}
+.logo-float:nth-child(4) {
+  top: 50%;
+  left: 60%;
+  animation-delay: 1.2s;
+}
+.logo-float:nth-child(5) {
+  top: 26%;
+  left: 70%;
+  animation-delay: 1.6s;
+}
+.logo-float:nth-child(6) {
+  top: 42%;
+  left: 68%;
+  animation-delay: 2s;
+}
+.logo-float:nth-child(7) {
+  top: 20%;
+  left: 78%;
+  animation-delay: 2.4s;
+}
+.logo-float:nth-child(8) {
+  top: 42%;
+  left: 82%;
+  animation-delay: 2.8s;
+}
+.logo-float:nth-child(9) {
+  top: 20%;
+  left: 85%;
+  animation-delay: 2.3s;
+}
+.logo-float:nth-child(10) {
+  top: 52%;
+  left: 92%;
+  animation-delay: 2.3s;
+}
+.logo-float:nth-child(11) {
+  top: 32%;
+  left: 55%;
+  animation-delay: 2.3s;
+}
+
+/**  Interacciones **/
+.enlarge-item {
+  @apply transition-transform duration-150 hover:scale-110 ease-in-out cursor-pointer;
+}
+
+/** Animaciones **/
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
