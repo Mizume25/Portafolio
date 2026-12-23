@@ -1,6 +1,6 @@
 <template>
     <button
-        class=" fill-in flex flex-row justify-center items-center rounded-xl enlarge-item nav-items  p-2 lg:w-10 h-10 "
+        class=" fill-in flex flex-row justify-center items-center rounded-xl enlarge-item bg-nav-items text-nav-text  p-2 lg:w-10 h-10 "
         @click="toogle">
         <component :is="icon" />
     </button>
