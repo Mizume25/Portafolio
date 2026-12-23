@@ -6,6 +6,11 @@ const router = createRouter({
   routes: [
     { path: '/', component: HomeView }
   ],
+  scrollBehavior: (to, _from, savedPosition) => {
+    if (savedPosition) return savedPosition
+    document.getElementById(to.hash.slice(1))?.scrollIntoView()
+    return false
+  },
 })
 
 export default router

@@ -6,131 +6,44 @@
 }
 
 body {
-  background-color: #ffffff;
+  background-color: var(--background);
+  color: var(--text);
   margin: 0;
   padding: 0;
   width: 100%;
   min-height: 100vh;
 }
 
-.dark body {
-  background-color: #001b6b;
-}
-
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
 }
 
+
 :root {
-  --bg-header: linear-gradient(to bottom, #fff4e6 0%, #ffd9a0 50%, #ffc67b 100%);
-
-  --nav-items: #fdcc88;
-  --nav-text: black;
-
-  --bg-card: #be945b;
+  --primary: #fdcc88; 
+  --primary-strong: #be945b; 
+  --on-primary: #000000; 
+  --background: #fff8ee; 
+  --text: #000000; 
+  --accent: #1e90ff;
+  --series-1: #1e90ff;
+  --line: #be945b; 
+  --overlay: rgb(0 0 0 / 0.5);
 }
 
 :root.dark {
-  --bg-header: linear-gradient(to bottom, #2a3560 0%, #33406e 50%, #3c4a78 100%);
-
-  --nav-items: #5d70b8;
-  --nav-text: white;
-  --bg-card: #8ca5f8;
+  --primary: #5d70b8;
+  --primary-strong: #8ca5f8;
+  --on-primary: #ffffff;
+  --background: #001b6b;
+  --text: #ffffff;
+  --accent: #fdcc88;
+  --series-1: #7dd3fc;
+  --line: #c3cfe0;
 }
 
-/** Clases Compartidas **/
-.logo-float {
-  position: absolute;
-  object-fit: contain;
-  opacity: 0.75;
-  cursor: pointer;
-  border-radius: 10%;
-  animation: floatUp 4s ease-in-out infinite;
-  transition: opacity 0.3s ease-in-out;
-}
 
-.logo-float:hover {
-  opacity: 0.85;
-  filter: var(--logo-hover-filter);
-}
-
-/* Fila Superior / Dispersión Alta */
-.logo-float:nth-child(1) {
-  top: 5%;
-  left: 5%;
-  animation-delay: 0s;
-} /* CSS */
-.logo-float:nth-child(2) {
-  top: 12%;
-  left: 35%;
-  animation-delay: 0.4s;
-} /* JS */
-.logo-float:nth-child(3) {
-  top: 4%;
-  left: 60%;
-  animation-delay: 0.8s;
-} /* TS */
-.logo-float:nth-child(4) {
-  top: 18%;
-  left: 82%;
-  animation-delay: 1.2s;
-} /* Java */
-
-/* Centro / Dispersión Media */
-.logo-float:nth-child(5) {
-  top: 32%;
-  left: 18%;
-  animation-delay: 1.6s;
-} /* PHP */
-.logo-float:nth-child(6) {
-  top: 25%;
-  left: 48%;
-  animation-delay: 2s;
-} /* MariaDB */
-.logo-float:nth-child(7) {
-  top: 38%;
-  left: 75%;
-  animation-delay: 2.4s;
-} /* Oracle */
-.logo-float:nth-child(8) {
-  top: 50%;
-  left: 5%;
-  animation-delay: 2.8s;
-} /* React */
-
-/* Fila Inferior / Dispersión Baja */
-.logo-float:nth-child(9) {
-  top: 52%;
-  left: 38%;
-  animation-delay: 0.3s;
-} /* Vue */
-.logo-float:nth-child(10) {
-  top: 68%;
-  left: 20%;
-  animation-delay: 0.7s;
-} /* Laravel */
-.logo-float:nth-child(11) {
-  top: 62%;
-  left: 58%;
-  animation-delay: 1.1s;
-} /* Next.js */
-.logo-float:nth-child(12) {
-  top: 72%;
-  left: 78%;
-  animation-delay: 1.5s;
-} /* Nuxt.js */
-
-/* Esquinas / Fondo */
-.logo-float:nth-child(13) {
-  top: 45%;
-  left: 85%;
-  animation-delay: 1.9s;
-} /* WordPress */
-.logo-float:nth-child(14) {
-  top: 65%;
-  left: 42%;
-  animation-delay: 2.2s;
-}
 
 /**  Interacciones **/
 .enlarge-item {
@@ -138,8 +51,18 @@ html {
 }
 
 @theme inline {
-  --color-nav-items: var(--nav-items);
-  --color-nav-text: var(--nav-text);
+  --color-primary: var(--primary);
+  --color-primary-strong: var(--primary-strong);
+  --color-on-primary: var(--on-primary);
+  --color-background: var(--background);
+  --color-text: var(--text);
+  --color-accent: var(--accent);
+  --color-line: var(--line);
+  --color-overlay: var(--overlay);
+  --color-header: var(--primary);
+  --color-nav-items: var(--primary);
+  --color-nav-text: var(--on-primary);
+  --color-card: var(--primary-strong);
 }
 
 /** Animaciones **/
@@ -152,5 +75,81 @@ html {
   to {
     opacity: 1;
     transform: translateX(0);
+  }
+}
+
+/* Entrada escalonada: --retraso marca cuándo empieza y --desde de dónde viene */
+@keyframes entrar {
+  from {
+    opacity: 0;
+    translate: var(--desde, -30px 0);
+  }
+}
+
+@keyframes entrarFoto {
+  from {
+    opacity: 0;
+    scale: 0.8;
+  }
+}
+
+.entra {
+  animation: entrar 1s ease-out var(--retraso, 0s) backwards;
+}
+
+.entra-foto {
+  animation: entrarFoto 1.4s ease-out backwards;
+}
+
+@keyframes deslizar {
+  from {
+    translate: -100% 0;
+  }
+}
+
+@keyframes velo {
+  from {
+    opacity: 0;
+  }
+}
+
+.sidebar-panel {
+  animation: deslizar 0.3s ease-out;
+}
+
+.sidebar-overlay {
+  animation: velo 0.3s ease-out;
+}
+
+.sidebar-panel[data-state='closed'] {
+  animation: deslizarFuera 0.25s ease-in forwards;
+}
+
+.sidebar-overlay[data-state='closed'] {
+  animation: veloFuera 0.25s ease-in forwards;
+}
+
+@keyframes deslizarFuera {
+  to {
+    translate: -100% 0;
+  }
+}
+
+@keyframes veloFuera {
+  to {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .sidebar-panel[data-state],
+  .sidebar-overlay[data-state],
+  .entra,
+  .entra-foto {
+    animation: none;
   }
 }

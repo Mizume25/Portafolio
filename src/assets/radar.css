@@ -1,0 +1,49 @@
+.trazo {
+  stroke-dasharray: 1;
+  animation: dibujar 1s ease-in-out both;
+}
+
+.aparece {
+  animation: aparecer 0.8s ease-out both;
+}
+
+/* Primero se dibuja el contorno y después se rellena */
+.area {
+  stroke-dasharray: 1;
+  animation:
+    dibujar 2.4s linear var(--inicio) both,
+    rellenar 1.4s ease-out calc(var(--inicio) + 2.2s) both;
+}
+
+.vertice {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: brotar 0.6s ease-out both;
+}
+
+.radar:not(.visible) * {
+  animation-play-state: paused;
+}
+
+@keyframes dibujar {
+  from { stroke-dashoffset: 1; }
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes aparecer {
+  from { opacity: 0; }
+}
+
+@keyframes rellenar {
+  from { fill-opacity: 0; }
+}
+
+@keyframes brotar {
+  from { opacity: 0; transform: scale(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .radar * {
+    animation: none !important;
+  }
+}

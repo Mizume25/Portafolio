@@ -22,37 +22,37 @@ export const NAV_MAIN = reactive<NavMainItem[]>([
     {
         id: 'projects',
         label: { es: 'proyectos', en: 'projects', ca: 'projectes' },
-        to: '/proyectos',
+        to: '#projects',
         icon: markRaw(FolderGit2),
-        active: true,
+        active: false,
     },
     {
         id: 'experience',
         label: { es: 'experiencia', en: 'experience', ca: 'experiència' },
-        to: '/experiencia',
+        to: '#experience',
         icon: markRaw(Briefcase),
         active: false,
     },
     {
         id: 'education',
         label: { es: 'formación', en: 'education', ca: 'formació' },
-        to: '/formacion',
+        to: '#education',
         icon: markRaw(GraduationCap),
         active: false,
     },
     {
         id: 'stack',
         label: { es: 'tecnologías', en: 'technologies', ca: 'tecnologies' },
-        to: '/tecnologias',
+        to: '#stack',
         icon: markRaw(Layers),
         active: false,
     },
     {
         id: 'profile',
         label: { es: 'perfil', en: 'profile', ca: 'perfil' },
-        to: '/perfil',
+        to: '#profile',
         icon: markRaw(CircleUser),
-        active: false,
+        active: true,
     },
 ])
 
@@ -97,3 +97,22 @@ export const CONTACT: NavItem[] = [
         active: false,
     },
 ]
+
+
+export const BIO = {
+    es: "Soy una persona versátil, curiosa y en constante aprendizaje. Me gusta trabajar en equipo, escuchar otras ideas y comunicar las mías con claridad. Afronto los problemas con calma y constancia, asumo mis responsabilidades y me adapto con facilidad a nuevas dinámicas que supongan un reto.",
+    en: "I'm a versatile, curious person who never stops learning. I like working in a team, listening to other ideas and communicating mine clearly. I approach problems with patience and persistence, take ownership of my responsibilities and adapt easily to new, challenging situations.",
+    ca: "Soc una persona versàtil, curiosa i en aprenentatge constant. M'agrada treballar en equip, escoltar altres idees i comunicar les meves amb claredat. Afronto els problemes amb calma i constància, assumeixo les meves responsabilitats i m'adapto amb facilitat a noves dinàmiques que suposin un repte.",
+}
+
+export const QUOTE = {
+    es: "Pero nada hace quien demasiado piensa.",
+    en: "But nothing is done by one who thinks too much.",
+    ca: "Però res no fa qui massa pensa.",
+}
+
+export const AUTOR = {
+    es: "Tasso, Aminta, Acto II, Escena 3, verso ult.",
+    en: "Tasso , Aminata, Act II, Scene 3, last line",
+    ca: "Tasso, Aminata Acte II, escena 3, últim vers",
+}

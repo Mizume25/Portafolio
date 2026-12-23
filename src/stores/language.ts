@@ -30,8 +30,8 @@ export function useLanguage() {
   /** Devuelve el texto según el idioma actual: t({ es: 'Hola', en: 'Hello', ca: 'Hola' }) */
   const t = (texts: Record<Language, string>) => texts[language.value]
 
-  return {
-    language: computed(() => language.value),
+    return {
+    lang: computed(() => language.value), 
     setLanguage,
     t,
   }

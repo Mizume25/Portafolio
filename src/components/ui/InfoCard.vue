@@ -1,42 +1,35 @@
 <template>
-    <div class="w-full lg:w-[65%] h-full p-4 lg:p-8 mt-10">
-        <div class="w-full h-auto min-h-full rounded-2xl background--card p-4">
-            <h3 class="text-lg font-bold">Información</h3>
-            <hr class="w-1/2 mb-2 border-gray-400">
+    <div class="w-full md:flex-1 xl:flex-3 min-w-0 max-w-4xl text-center md:text-start">
+        <h1 style="--retraso: 0.3s" class="entra text-3xl md:text-4xl lg:text-5xl font-bold text-balance">Gabriel Junior Nivicela Masaco</h1>
+        <h2 style="--retraso: 0.55s" class="entra mt-2 text-xl md:text-2xl lg:text-3xl font-semibold italic">Backend web Developer</h2>
 
-            <h2 class="ps-2 text-xl lg:text-2xl font-semibold mb-2 text-start">Gabriel Junior Nivicela Masaco</h2>
-            <h3 class="ps-2 text-base lg:text-lg font-medium mb-2 max-sm:text-center">
-                <Cake class="inline" />
+        <div class="mt-4 flex flex-col gap-2 text-base lg:text-lg font-medium">
+            <p style="--retraso: 0.8s" class="entra flex items-center justify-center md:justify-start gap-2">
+                <Cake class="shrink-0" :size="20" />
                 21 de mayo de 2005 - {{ age }} años
-            </h3>
-            <h4 class="ps-2 text-sm lg:text-md font-light mb-2 max-sm:text-center">
-                <MapPin class="inline" />
-                L'Hospitalet de l'Infant, Tarragona
-            </h4>
-
-            <h3 class="text-lg font-bold mt-3">Contacto</h3>
-            <hr class="w-1/2 mb-2 border-gray-400">
-            <div class="w-full lg:w-full grid grid-cols-2 gap-4">
-                <LinkButton v-for="v in CONTACT" :key="v.label" :label="v.label" :icon="v.icon"
-                    stl="w-full enlarge-item" />
-            </div>
+            </p>
+            <p style="--retraso: 1s" class="entra flex items-center justify-center md:justify-start gap-2">
+                <MapPin class="shrink-0" :size="20" />
+                <a href="https://maps.app.goo.gl/YEDGnCdcNG2BYLM58" class="hover:underline">L'Hospitalet de l'Infant, Tarragona</a>
+            </p>
         </div>
+
+        <p style="--retraso: 1.25s" class="entra mt-4 text-base lg:text-lg leading-relaxed">{{ BIO[lang] }}</p>
     </div>
 </template>
 
 <script setup lang="ts">
 import { useAge } from '@/composables/useAge';
-import { CONTACT } from '@/utils/constants';
-import { MapPin, Cake } from '@lucide/vue';
-import LinkButton from '@/components/LinkButton.vue';
+import { useLanguage } from '@/stores/language';
+import { BIO } from '@/utils/constants';
+import { MapPin, Cake, Book } from '@lucide/vue';
+
 const { age } = useAge();
 
-console.log(CONTACT)
+const { lang } = useLanguage();
+
+
+
 
 </script>
 
-<style scoped>
-.background--card {
-    background-color: var(--bg-card);
-}
-</style>

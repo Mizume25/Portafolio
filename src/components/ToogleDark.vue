@@ -1,29 +1,16 @@
 <template>
     <button
         class=" fill-in flex flex-row justify-center items-center rounded-xl enlarge-item bg-nav-items text-nav-text  p-2 lg:w-10 h-10 "
-        @click="toogle">
-        <component :is="icon" />
+        @click="toggleDark">
+        <component :is="isDark ? Sun : Moon" />
     </button>
 </template>
 
 <script setup lang="ts">
-import { Moon, Sun, type LucideIcon } from '@lucide/vue';
-import { ref } from 'vue';
+import { Moon, Sun } from '@lucide/vue';
+import { useTheme } from '@/stores/theme';
 
-function toggleDark() {
-    document.documentElement.classList.toggle('dark')
-}
-
-
-let icon = ref<LucideIcon>(Moon);
-
-const toogle = () => {
-    icon.value = icon.value == Moon ? Sun : Moon;
-    toggleDark();
-}
-
-
-
+const { isDark, toggleDark } = useTheme();
 </script>
 
 <style lang="scss" scoped></style>

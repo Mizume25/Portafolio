@@ -6,10 +6,10 @@
             class="absolute top-1 bottom-1 left-1 w-10 rounded-lg bg-nav-text/20 transition-transform duration-300 ease-in-out"
             :style="{ transform: `translateX(${activeIndex * 100}%)` }" />
 
-        <button v-for="lang in LANGUAGES" :key="lang" type="button" role="tab" :aria-selected="language === lang"
+        <button v-for="l in LANGUAGES" :key="l" type="button" role="tab" :aria-selected="lang === l"
             class="relative z-10 w-10 h-full text-sm font-semibold uppercase cursor-pointer rounded-lg transition-opacity duration-200"
-            :class="language === lang ? 'opacity-100' : 'opacity-60 hover:opacity-100'" @click="setLanguage(lang)">
-            {{ lang }}
+            :class="lang === l ? 'opacity-100' : 'opacity-60 hover:opacity-100'" @click="setLanguage(l)">
+            {{ l }}
         </button>
     </div>
 </template>
@@ -18,7 +18,7 @@
 import { computed } from 'vue';
 import { LANGUAGES, useLanguage } from '@/stores/language';
 
-const { language, setLanguage } = useLanguage();
+const { lang, setLanguage } = useLanguage();
 
-const activeIndex = computed(() => LANGUAGES.indexOf(language.value));
+const activeIndex = computed(() => LANGUAGES.indexOf(lang.value));
 </script>
