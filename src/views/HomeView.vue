@@ -14,6 +14,8 @@
 
     <Technologies />
 
+    <Contact />
+
   </div>
 </template>
 
@@ -24,6 +26,7 @@ import Projects from '@/components/Projects.vue';
 import Experience from '@/components/Experience.vue';
 import Education from '@/components/Education.vue';
 import Technologies from '@/components/Technologies.vue';
+import Contact from '@/components/Contact.vue';
 
 
 

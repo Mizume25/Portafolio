@@ -20,6 +20,13 @@ export type NavMainItem = Omit<NavItem, 'label'> & {
 /** Nav principal */
 export const NAV_MAIN = reactive<NavMainItem[]>([
     {
+        id: 'profile',
+        label: { es: 'perfil', en: 'profile', ca: 'perfil' },
+        to: '#profile',
+        icon: markRaw(CircleUser),
+        active: true,
+    },
+    {
         id: 'projects',
         label: { es: 'proyectos', en: 'projects', ca: 'projectes' },
         to: '#projects',
@@ -46,13 +53,6 @@ export const NAV_MAIN = reactive<NavMainItem[]>([
         to: '#stack',
         icon: markRaw(Layers),
         active: false,
-    },
-    {
-        id: 'profile',
-        label: { es: 'perfil', en: 'profile', ca: 'perfil' },
-        to: '#profile',
-        icon: markRaw(CircleUser),
-        active: true,
     },
 ])
 
@@ -113,6 +113,6 @@ export const QUOTE = {
 
 export const AUTOR = {
     es: "Tasso, Aminta, Acto II, Escena 3, verso ult.",
-    en: "Tasso , Aminata, Act II, Scene 3, last line",
-    ca: "Tasso, Aminata Acte II, escena 3, últim vers",
+    en: "Tasso, Aminta, Act II, Scene 3, last line",
+    ca: "Tasso, Aminta, Acte II, escena 3, últim vers",
 }

@@ -30,16 +30,6 @@
                     </a>
                 </nav>
 
-                <!-- Contacto -->
-                <div class="flex flex-col gap-2 pt-6 border-t border-line">
-                    <a v-for="item in CONTACT" :key="item.id" :href="item.to" :class="[ITEM, 'bg-nav-items text-nav-text']"
-                        :download="item.id === 'cv' ? 'Gabriel Junior Nivicela Masaco' : undefined"
-                        @click="open = false">
-                        <component :is="item.icon" :size="20" class="shrink-0" />
-                        {{ item.label }}
-                    </a>
-                </div>
-
                 <!-- Ajustes -->
                 <div class="mt-auto flex items-center justify-between pt-6 border-t border-line">
                     <LanguageSwitch />
@@ -54,7 +44,7 @@
 import { onBeforeUnmount, onMounted, ref } from 'vue';
 import { DialogClose, DialogContent, DialogOverlay, DialogPortal, DialogRoot, DialogTitle, DialogTrigger } from 'reka-ui';
 import { Menu, X } from '@lucide/vue';
-import { CONTACT, NAV_MAIN, change } from '@/utils/constants';
+import { NAV_MAIN, change } from '@/utils/constants';
 import { useLanguage } from '@/stores/language';
 import LanguageSwitch from './LanguageSwitch.vue';
 import ToogleDark from './ToogleDark.vue';

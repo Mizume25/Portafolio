@@ -53,7 +53,7 @@ export const TECH_BLOCKS = {
       title: 'Entre el backend y el frontend',
       text: [
         'Backend a la derecha, frontend a la izquierda. En azul, lo aprendido por mi cuenta; en naranja, lo aplicado en la empresa.',
-        'En mis practias dual intensiva mi jefe me dijo esta el backend y el frontend, y depues la \"realidad\". Aqui esta la mía ',
+        'En mis prácticas de FP dual intensiva, mi jefe me dijo: «Está el backend y el frontend, y después la realidad». Aquí está la mía.',
         'Puntos fuertes:',
         'Accesibilidad: resolví problemas en webs municipales para cumplir la legislación española.',
         'Despliegue: he publicado cambios en producción en proyectos personales y laborales.',

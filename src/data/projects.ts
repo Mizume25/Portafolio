@@ -32,7 +32,7 @@ export const PROJECTS: Project[] = [
     repo: 'https://github.com/Mizume25/MizumeBlog',
     active: true,
     desc: {
-      es: 'Plataforma web full-stack com blog personal con arquitectura desacoplada: Laravel como API REST y React con TypeScript en el frontend. Incluye autenticación robusta, servicios externos y APIs de terceros.',
+      es: 'Plataforma web full-stack de blog personal con arquitectura desacoplada: Laravel como API REST y React con TypeScript en el frontend. Incluye autenticación robusta, servicios externos y APIs de terceros.',
       en: 'Full-stack personal blog platform with a decoupled architecture: Laravel as a REST API and React with TypeScript on the frontend. It includes robust authentication, external services and third-party APIs.',
       ca: 'Plataforma web full-stack de blog personal amb arquitectura desacoblada: Laravel com a API REST i React amb TypeScript al frontend. Inclou autenticació robusta, serveis externs i APIs de tercers.',
     },

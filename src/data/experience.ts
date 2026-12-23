@@ -81,9 +81,9 @@ export const EXPERIENCE: TimelineItem[] = [
     },
     locations: [{ name: 'Plaça Prim, Reus', maps: maps('Studiogenesis, Plaça Prim, Reus') }],
     desc: {
-      es: 'Mi primer trabajo relacionado con lo que estudio. Aquí he empezado a ser resolutivo y creativo: he tenido que ingeniármelas para desenvolverme en las pruebas técnicas y en el día a día del trabajo.',
-      en: 'My first job related to what I study. This is where I have started to become resourceful and creative: I have had to find my own way through technical tests and day-to-day work.',
-      ca: "La meva primera feina relacionada amb el que estudio. Aquí he començat a ser resolutiu i creatiu: he hagut d'enginyar-me-les per desenvolupar-me en les proves tècniques i en el dia a dia de la feina.",
+      es: 'Mi primer trabajo relacionado con lo que estudio. Aquí he empezado a ser resolutivo y creativo: he tenido que ingeniármelas para desenvolverme en las pruebas técnicas y en el día a día del trabajo. He resuelto problemas de accesibilidad en webs municipales y he publicado cambios en producción.',
+      en: 'My first job related to what I study. This is where I have started to become resourceful and creative: I have had to find my own way through technical tests and day-to-day work. I have fixed accessibility issues on municipal websites and released changes to production.',
+      ca: "La meva primera feina relacionada amb el que estudio. Aquí he començat a ser resolutiu i creatiu: he hagut d'enginyar-me-les per desenvolupar-me en les proves tècniques i en el dia a dia de la feina. He resolt problemes d'accessibilitat en webs municipals i he publicat canvis a producció.",
     },
     skills: [
       { es: 'Resolutivo', en: 'Resourceful', ca: 'Resolutiu' },

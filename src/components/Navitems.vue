@@ -23,20 +23,6 @@
                 </span>
             </a>
         </div>
-
-        <div class=" w-full lg:w-auto h-auto flex flex-row justify-start lg:justify-end gap-5">
-            <a v-for="item in CONTACT" :key="item.label" :href="item.to" v-on:click="$event => change(item.id)"
-                :download="item.id === 'cv' ? 'Gabriel Junior Nivicela Masaco' : ''"
-                class="fill-in enlarge-item group flex flex-row items-center justify-center lg:justify-start gap-2 w-12 lg:w-10 h-10 p-4 lg:ps-2 lg:pe-2 rounded-xl bg-nav-items text-nav-text overflow-hidden ease-in-out duration-300 hover:w-auto">
-                <component :is="item.icon" :size="20" class="shrink-0" />
-                <span
-                    class="hidden lg:block capitalize whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 delay-100 ease-in-out">
-                    {{ item.label }}
-                </span>
-            </a>
-        </div>
-
-
     </div>
 </template>
 
@@ -45,7 +31,6 @@ import { NAV_MAIN, change } from '@/utils/constants';
 import ToogleDark from './ToogleDark.vue';
 import LanguageSwitch from './LanguageSwitch.vue';
 import MobileSidebar from './MobileSidebar.vue';
-import { CONTACT } from '@/utils/constants';
 import { useLanguage } from '@/stores/language';
 
 const { lang } = useLanguage();
