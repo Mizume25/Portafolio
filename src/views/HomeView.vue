@@ -1,7 +1,7 @@
 <template>
   <div class="min-h-screen w-full overflow-x-clip">
 
- 
+
     <Navitems />
 
     <Profile />
@@ -30,7 +30,7 @@ import Education from '@/components/Education.vue';
 import Certificates from '@/components/Certificates.vue';
 import Technologies from '@/components/Technologies.vue';
 import Contact from '@/components/Contact.vue';
-
+//
 
 
 
