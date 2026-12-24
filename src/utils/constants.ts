@@ -1,6 +1,6 @@
 
 import { reactive, markRaw } from 'vue';
-import { Turtle, Mail, GitBranchPlusIcon, BriefcaseBusiness, Code, CircleUser, Briefcase, FolderGit2, Layers, GitFork, type LucideIcon, DownloadCloud, Download, GraduationCap } from '@lucide/vue';
+import { Turtle, Mail, GitBranchPlusIcon, BriefcaseBusiness, Code, CircleUser, Briefcase, FolderGit2, Layers, GitFork, type LucideIcon, DownloadCloud, Download, GraduationCap, Award } from '@lucide/vue';
 import type { Language } from '@/stores/language';
 
 /** Constantes del portafolio */
@@ -45,6 +45,13 @@ export const NAV_MAIN = reactive<NavMainItem[]>([
         label: { es: 'formación', en: 'education', ca: 'formació' },
         to: '#education',
         icon: markRaw(GraduationCap),
+        active: false,
+    },
+    {
+        id: 'certificates',
+        label: { es: 'certificados', en: 'certificates', ca: 'certificats' },
+        to: '#certificates',
+        icon: markRaw(Award),
         active: false,
     },
     {

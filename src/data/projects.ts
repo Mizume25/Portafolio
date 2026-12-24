@@ -44,6 +44,11 @@ export const PROJECTS: Project[] = [
     ],
     services: [
       {
+        name: 'Hostinger',
+        use: { es: 'Hosting', en: 'Hosting', ca: 'Hosting' },
+        logo: '/IMG/hostinger.png',
+      },
+      {
         name: 'AWS SES',
         use: { es: 'Envío de correos', en: 'Email delivery', ca: 'Enviament de correus' },
         logo: '/IMG/aws.png',

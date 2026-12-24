@@ -12,6 +12,8 @@
 
     <Education />
 
+    <Certificates />
+
     <Technologies />
 
     <Contact />
@@ -25,6 +27,7 @@ import Profile from '@/components/Profile.vue';
 import Projects from '@/components/Projects.vue';
 import Experience from '@/components/Experience.vue';
 import Education from '@/components/Education.vue';
+import Certificates from '@/components/Certificates.vue';
 import Technologies from '@/components/Technologies.vue';
 import Contact from '@/components/Contact.vue';
 
