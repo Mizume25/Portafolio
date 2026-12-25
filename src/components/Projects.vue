@@ -54,6 +54,12 @@
                                 </svg>
                                 GitHub
                             </a>
+                            <a v-if="project.url" :href="project.url" target="_blank" rel="noopener noreferrer"
+                                :aria-label="`${TEXTS.visit[lang]} - ${project.name}`"
+                                class="flex items-center gap-2 h-9 px-3 rounded-xl bg-primary text-on-primary text-sm font-medium transition-transform duration-150 hover:scale-105">
+                                <ExternalLink :size="20" aria-hidden="true" />
+                                {{ TEXTS.visit[lang] }}
+                            </a>
                         </div>
                         <p class="mt-3 leading-relaxed">{{ project.desc[lang] }}</p>
                     </div>
@@ -89,7 +95,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 import { CarouselContent, CarouselIndicator, CarouselItem, CarouselNext, CarouselPrevious, CarouselRoot, CarouselViewport } from 'reka-ui';
-import { ChevronLeft, ChevronRight } from '@lucide/vue';
+import { ChevronLeft, ChevronRight, ExternalLink } from '@lucide/vue';
 import { siGithub } from 'simple-icons';
 import { PROJECTS } from '@/data/projects';
 import { useLanguage } from '@/stores/language';
@@ -108,6 +114,7 @@ const TEXTS = {
     tools: { es: 'Herramientas', en: 'Tools', ca: 'Eines' },
     active: { es: 'Activo', en: 'Active', ca: 'Actiu' },
     archived: { es: 'Archivado', en: 'Archived', ca: 'Arxivat' },
+    visit: { es: 'Ver web', en: 'Visit site', ca: 'Veure web' },
     previous: { es: 'Proyecto anterior', en: 'Previous project', ca: 'Projecte anterior' },
     next: { es: 'Proyecto siguiente', en: 'Next project', ca: 'Projecte següent' },
 };

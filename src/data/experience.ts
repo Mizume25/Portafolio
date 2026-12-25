@@ -33,9 +33,9 @@ export const EXPERIENCE: TimelineItem[] = [
     type: { es: '2 temporadas', en: '2 seasons', ca: '2 temporades' },
     locations: [{ name: 'Miami Platja, Tarragona', maps: maps('Restaurante Pizzeria Rally, Miami Platja, Tarragona') }],
     desc: {
-      es: 'Cocina, pizzería, postres y lavado de platos. Aquí desarrollé proactividad y versatilidad: las semanas de 48 horas exigían mantener el máximo rendimiento durante largas jornadas y ser autónomo en cada puesto para apoyar al equipo de cocina.',
-      en: 'Kitchen, pizza, desserts and dishwashing. This is where I developed proactivity and versatility: 48-hour weeks meant keeping up peak performance through long shifts and working autonomously at every station to support the kitchen team.',
-      ca: "Cuina, pizzeria, postres i rentat de plats. Aquí vaig desenvolupar proactivitat i versatilitat: les setmanes de 48 hores exigien mantenir el màxim rendiment durant llargues jornades i ser autònom a cada lloc per donar suport a l'equip de cuina.",
+      es: 'Cocina, pizzería, postres y lavado de platos. Aquí desarrollé proactividad y versatilidad: las largas jornadas exigían mantener el máximo rendimiento y ser autónomo en cada puesto para apoyar al equipo de cocina.',
+      en: 'Kitchen, pizza, desserts and dishwashing. This is where I developed proactivity and versatility: long shifts meant keeping up peak performance and working autonomously at every station to support the kitchen team.',
+      ca: "Cuina, pizzeria, postres i rentat de plats. Aquí vaig desenvolupar proactivitat i versatilitat: les llargues jornades exigien mantenir el màxim rendiment i ser autònom a cada lloc per donar suport a l'equip de cuina.",
     },
     skills: [
       { es: 'Proactivo', en: 'Proactive', ca: 'Proactiu' },

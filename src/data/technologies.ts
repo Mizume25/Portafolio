@@ -5,20 +5,114 @@ type Block = Record<Language, { title: string; text: string[] }>
 
 export type Level = { name: string | Record<Language, string>; level: number; logo: string }
 
-export const STACK_LEVELS: Level[] = [
-  { name: 'Laravel', level: 90, logo: '/IMG/laravel-logo.png' },
-  { name: 'PHP', level: 90, logo: '/IMG/php_logo.png' },
-  { name: 'TypeScript / JavaScript', level: 80, logo: '/IMG/TypeScript-logo.png' },
-  { name: 'React', level: 80, logo: '/IMG/React-logo.png' },
-  { name: 'Drupal', level: 70, logo: '/IMG/drupal-logo.png' },
-  { name: 'MariaDB / MySQL', level: 60, logo: '/IMG/MariaDB-dark-logo.png' },
-  { name: 'Java', level: 60, logo: '/IMG/java.png' },
-  { name: 'WordPress', level: 70, logo: '/IMG/wordpress-logo.png' },
-  { name: 'Nuxt', level: 40, logo: '/IMG/nuxt-logo.png' },
-  { name: 'Vue', level: 30, logo: '/IMG/vue-logo.png' },
-  { name: 'PostgreSQL', level: 20, logo: '/IMG/postgresql.png' },
-  { name: 'Supabase', level: 20, logo: '/IMG/supabase.png' },
-  { name: 'Next.js', level: 10, logo: '/IMG/next-dark.png' },
+export type LevelGroup = { id: string; title: Record<Language, string>; levels: Level[] }
+
+export const STACK_GROUPS: LevelGroup[] = [
+  {
+    id: 'languages',
+    title: { es: 'Lenguajes', en: 'Languages', ca: 'Llenguatges' },
+    levels: [
+      { name: 'PHP', level: 90, logo: '/IMG/php_logo.png' },
+      { name: 'TypeScript / JavaScript', level: 80, logo: '/IMG/TypeScript-logo.png' },
+      { name: 'Java', level: 60, logo: '/IMG/java.png' },
+    ],
+  },
+  {
+    id: 'frameworks',
+    title: { es: 'Frameworks y librerías', en: 'Frameworks and libraries', ca: 'Frameworks i llibreries' },
+    levels: [
+      { name: 'Laravel', level: 90, logo: '/IMG/laravel-logo.png' },
+      { name: 'React', level: 80, logo: '/IMG/React-logo.png' },
+      { name: 'Nuxt', level: 40, logo: '/IMG/nuxt-logo.png' },
+      { name: 'Vue', level: 30, logo: '/IMG/vue-logo.png' },
+      { name: 'Next.js', level: 10, logo: '/IMG/next-dark.png' },
+    ],
+  },
+  {
+    id: 'databases',
+    title: { es: 'Bases de datos', en: 'Databases', ca: 'Bases de dades' },
+    levels: [
+      { name: 'MariaDB / MySQL', level: 80, logo: '/IMG/MariaDB-dark-logo.png' },
+      { name: 'PostgreSQL', level: 20, logo: '/IMG/postgresql.png' },
+    ],
+  },
+  {
+    id: 'cms',
+    title: { es: 'CMS', en: 'CMS', ca: 'CMS' },
+    levels: [
+      { name: 'Drupal', level: 70, logo: '/IMG/drupal-logo.png' },
+      { name: 'WordPress', level: 70, logo: '/IMG/wordpress-logo.png' },
+    ],
+  },
+  {
+    id: 'baas',
+    title: { es: 'Backend as a Service (BaaS)', en: 'Backend as a Service (BaaS)', ca: 'Backend as a Service (BaaS)' },
+    levels: [
+      { name: 'Supabase', level: 20, logo: '/IMG/supabase.png' },
+    ],
+  },
+]
+
+export type WorkStack = {
+  id: string
+  name: string
+  techs: { name: string; logo: string }[]
+  usage: Record<Language, string>
+  strong: Record<Language, string>
+  weak: Record<Language, string>
+}
+
+export const WORK_STACKS: WorkStack[] = [
+  {
+    id: 'laravel-react',
+    name: 'Laravel + React',
+    techs: [
+      { name: 'Laravel', logo: '/IMG/laravel-logo.png' },
+      { name: 'Inertia.js', logo: '/IMG/inertia.png' },
+      { name: 'React', logo: '/IMG/React-logo.png' },
+      { name: 'TypeScript', logo: '/IMG/TypeScript-logo.png' },
+      { name: 'TailwindCSS', logo: '/IMG/tailwind-css.png' },
+    ],
+    usage: {
+      es: 'En MizumeBlog, mi proyecto personal activo y publicado en producción.',
+      en: 'In MizumeBlog, my active personal project, live in production.',
+      ca: 'A MizumeBlog, el meu projecte personal actiu i publicat a producció.',
+    },
+    strong: {
+      es: 'El backend: modelado de datos, autenticación e integración de servicios externos.',
+      en: 'The backend: data modelling, authentication and integration of external services.',
+      ca: "El backend: modelatge de dades, autenticació i integració de serveis externs.",
+    },
+    weak: {
+      es: 'El diseño de interfaces y la animación en el frontend.',
+      en: 'Interface design and animation on the frontend.',
+      ca: "El disseny d'interfícies i l'animació al frontend.",
+    },
+  },
+  {
+    id: 'drupal',
+    name: 'Drupal + PHP',
+    techs: [
+      { name: 'Drupal', logo: '/IMG/drupal-logo.png' },
+      { name: 'PHP', logo: '/IMG/php_logo.png' },
+      { name: 'Bootstrap', logo: '/IMG/bootstrap.png' },
+    ],
+    usage: {
+      es: 'En mis prácticas en Studiogenesis. Es un stack muy usado en el desarrollo de proyectos municipales.',
+      en: 'During my internship at Studiogenesis. It is a stack widely used to develop municipal projects.',
+      ca: 'A les meves pràctiques a Studiogenesis. És un stack molt utilitzat en el desenvolupament de projectes municipals.',
+    },
+    strong: {
+      es: 'La accesibilidad: he resuelto problemas en webs municipales para cumplir la legislación española.',
+      en: 'Accessibility: I have fixed issues on municipal websites to comply with Spanish law.',
+      ca: "L'accessibilitat: he resolt problemes en webs municipals per complir la legislació espanyola.",
+    },
+    weak: {
+      es: 'El recorrido: llevo menos tiempo con Drupal que con Laravel y aún me queda ecosistema por conocer.',
+      en: 'Mileage: I have spent less time with Drupal than with Laravel and still have more of its ecosystem to explore.',
+      ca: "El recorregut: fa menys temps que treballo amb Drupal que amb Laravel i encara em queda ecosistema per conèixer.",
+    },
+  },
 ]
 
 export type Autonomy = 1 | 2 | 3
@@ -90,23 +184,37 @@ export const TECH_BLOCKS = {
     es: {
       title: 'Las tecnologías que más he practicado',
       text: [
-        'El nivel refleja el tiempo que llevo trabajando con cada una, tanto por mi cuenta como en la empresa.',
+        'El nivel refleja el tiempo que llevo trabajando con cada una, tanto por mi cuenta como en la empresa. Separo lenguajes y frameworks porque no es lo mismo programar en PHP que trabajar con Laravel.',
         'Laravel y PHP son mi base, seguidos de TypeScript y React. MariaDB y MySQL están presentes en casi todo lo que hago.',
       ],
     },
     en: {
       title: 'The technologies I have practised most',
       text: [
-        'The level reflects how long I have been working with each one, both on my own and on the job.',
+        'The level reflects how long I have been working with each one, both on my own and on the job. I keep languages and frameworks apart because programming in PHP is not the same as working with Laravel.',
         'Laravel and PHP are my foundation, followed by TypeScript and React. MariaDB and MySQL are part of almost everything I do.',
       ],
     },
     ca: {
       title: 'Les tecnologies que més he practicat',
       text: [
-        "El nivell reflecteix el temps que fa que treballo amb cadascuna, tant pel meu compte com a l'empresa.",
+        "El nivell reflecteix el temps que fa que treballo amb cadascuna, tant pel meu compte com a l'empresa. Separo llenguatges i frameworks perquè no és el mateix programar en PHP que treballar amb Laravel.",
         'Laravel i PHP són la meva base, seguits de TypeScript i React. MariaDB i MySQL són presents en gairebé tot el que faig.',
       ],
+    },
+  },
+  workStacks: {
+    es: {
+      title: 'Los stacks con los que trabajo',
+      text: ['Solo incluyo los que he usado con continuidad, en la empresa o en un proyecto propio. Una prueba técnica no basta para decir que domino un stack.'],
+    },
+    en: {
+      title: 'The stacks I work with',
+      text: ['I only include the ones I have used consistently, on the job or in a project of my own. One technical test is not enough to claim I have mastered a stack.'],
+    },
+    ca: {
+      title: 'Els stacks amb què treballo',
+      text: ["Només incloc els que he fet servir amb continuïtat, a l'empresa o en un projecte propi. Una prova tècnica no és suficient per dir que domino un stack."],
     },
   },
   tools: {
@@ -144,6 +252,7 @@ export const TECH_BLOCKS = {
       text: [
         'En cloud todavía tengo poca experiencia: lo que he configurado es sencillo y está en MizumeBlog, mi proyecto activo.',
         'AWS SES envía los correos, Cloudflare reenvía los que llegan al dominio y Google OAuth permite iniciar sesión.',
+        'También he aprendido a usar Google Search Console para indexar mi página web en Google.',
       ],
     },
     en: {
@@ -151,6 +260,7 @@ export const TECH_BLOCKS = {
       text: [
         'I still have little cloud experience: what I have set up is simple and is part of MizumeBlog, my active project.',
         'AWS SES sends the emails, Cloudflare forwards the ones that reach the domain and Google OAuth handles sign-in.',
+        'I have also learned to use Google Search Console to get my website indexed on Google.',
       ],
     },
     ca: {
@@ -158,6 +268,7 @@ export const TECH_BLOCKS = {
       text: [
         'En cloud encara tinc poca experiència: el que he configurat és senzill i és a MizumeBlog, el meu projecte actiu.',
         'AWS SES envia els correus, Cloudflare reenvia els que arriben al domini i Google OAuth permet iniciar sessió.',
+        'També he après a fer servir Google Search Console per indexar la meva pàgina web a Google.',
       ],
     },
   },

@@ -1,4 +1,4 @@
-import { siGoogle, siMysql, type SimpleIcon } from 'simple-icons'
+import { siGoogle, siGooglesearchconsole, type SimpleIcon } from 'simple-icons'
 import type { Language } from '@/stores/language'
 
 type Texts = Record<Language, string>
@@ -15,6 +15,7 @@ export type Project = {
   name: string
   image: string
   repo: string
+  url?: string
   isLogo?: boolean
   active: boolean
   desc: Texts
@@ -28,8 +29,9 @@ export const PROJECTS: Project[] = [
   {
     id: 'mizumeblog',
     name: 'MizumeBlog',
-    image: '/IMG/projects/mizumeblog.webp',
+    image: '/IMG/projects/mizumeblog.jpg',
     repo: 'https://github.com/Mizume25/MizumeBlog',
+    url: 'https://mizumeblog.es',
     active: true,
     desc: {
       es: 'Plataforma web full-stack de blog personal con arquitectura desacoplada: Laravel como API REST y React con TypeScript en el frontend. Incluye autenticación robusta, servicios externos y APIs de terceros.',
@@ -37,7 +39,7 @@ export const PROJECTS: Project[] = [
       ca: 'Plataforma web full-stack de blog personal amb arquitectura desacoblada: Laravel com a API REST i React amb TypeScript al frontend. Inclou autenticació robusta, serveis externs i APIs de tercers.',
     },
     stack: [
-      { name: 'Laravel 11', logo: '/IMG/laravel-logo.png' },
+      { name: 'Laravel 13', logo: '/IMG/laravel-logo.png' },
       { name: 'React', logo: '/IMG/React-logo.png' },
       { name: 'TypeScript', logo: '/IMG/TypeScript-logo.png' },
       { name: 'TailwindCSS', logo: '/IMG/tailwind-css.png' },
@@ -62,6 +64,11 @@ export const PROJECTS: Project[] = [
         name: 'Google OAuth',
         use: { es: 'Inicio de sesión', en: 'Sign-in', ca: 'Inici de sessió' },
         icon: siGoogle,
+      },
+      {
+        name: 'Google Search Console',
+        use: { es: 'Indexación en Google', en: 'Google indexing', ca: 'Indexació a Google' },
+        icon: siGooglesearchconsole,
       },
     ],
     note: {
@@ -113,32 +120,12 @@ export const PROJECTS: Project[] = [
     },
     stack: [
       { name: 'Nuxt', logo: '/IMG/nuxt-logo.png' },
+      { name: 'Vue', logo: '/IMG/vue-logo.png' },
       { name: 'TypeScript', logo: '/IMG/TypeScript-logo.png' },
       { name: 'TailwindCSS', logo: '/IMG/tailwind-css.png' },
     ],
     services: [],
     tools: [{ name: 'API REST', logo: '/IMG/api-rest.png' }],
-  },
-  {
-    id: 'blogpersonal',
-    name: 'BlogPersonal',
-    image: '/IMG/projects/blogpersonal.webp',
-    repo: 'https://github.com/Mizume25/BlogPersonal',
-    active: false,
-    desc: {
-      es: 'Primera versión de mi blog personal: HTML, CSS y JavaScript en el frontend, con PHP y MySQL en el backend. Diseño responsive con CSS puro.',
-      en: 'First version of my personal blog: HTML, CSS and JavaScript on the frontend, with PHP and MySQL on the backend. Responsive design with plain CSS.',
-      ca: 'Primera versió del meu blog personal: HTML, CSS i JavaScript al frontend, amb PHP i MySQL al backend. Disseny responsive amb CSS pur.',
-    },
-    stack: [
-      { name: 'HTML', logo: '/IMG/html-logo.png' },
-      { name: 'CSS', logo: '/IMG/css-logo.png' },
-      { name: 'JavaScript', logo: '/IMG/js-logo.png' },
-      { name: 'PHP', logo: '/IMG/php_logo.png' },
-      { name: 'MySQL', icon: siMysql },
-    ],
-    services: [],
-    tools: [],
   },
   {
     id: 'sg-portal',

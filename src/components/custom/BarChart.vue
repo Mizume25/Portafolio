@@ -1,6 +1,6 @@
 <template>
     <figure>
-        <figcaption class="mb-4 text-sm font-medium">{{ caption }}</figcaption>
+        <figcaption class="mb-4" :class="heading ? 'text-lg font-bold' : 'text-sm font-medium'">{{ caption }}</figcaption>
 
         <ul class="flex flex-col gap-2">
             <li v-for="(row, i) in rows" :key="row.name" :title="row.hint"
@@ -41,7 +41,8 @@ export type Bar = {
 
 defineProps<{
     caption: string,
-    rows: Bar[]
+    rows: Bar[],
+    heading?: boolean
 }>();
 </script>
 

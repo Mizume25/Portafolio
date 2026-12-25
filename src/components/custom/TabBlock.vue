@@ -1,8 +1,8 @@
 <template>
-    <div class="grid lg:grid-cols-2 items-center gap-8 lg:gap-12">
+    <div class="grid items-center gap-8" :class="wide ? '' : 'lg:grid-cols-2 lg:gap-12'">
 
         <!-- Gráfico -->
-        <div class="w-full max-w-2xl mx-auto min-w-0">
+        <div class="w-full mx-auto min-w-0" :class="wide ? 'order-last' : 'max-w-2xl'">
             <slot />
         </div>
 
@@ -19,6 +19,7 @@
 <script setup lang="ts">
 defineProps<{
     title: string,
-    text: string[]
+    text: string[],
+    wide?: boolean
 }>();
 </script>
