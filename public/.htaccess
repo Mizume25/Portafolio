@@ -1,0 +1,9 @@
+# Las rutas de Vue (/networks) no son archivos: se sirve index.html y vue-router pinta la vista.
+# Lo que lleva extensión (.js, .css, .png...) queda fuera, para que un archivo que falte siga dando 404.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond %{REQUEST_URI} !\.[a-zA-Z0-9]+$
+  RewriteRule ^ index.html [L]
+</IfModule>

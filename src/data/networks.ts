@@ -1,15 +1,14 @@
-import {
-  IconBook,
-  IconBrandGmail,
-  IconBrandInstagram,
-  IconBrandLinkedinFilled,
-  IconBrandReddit,
-  IconBrandTiktokFilled,
-  IconBrandTwitterFilled,
-  IconCoffee,
-  IconFileCv,
-  type Icon,
-} from '@tabler/icons-vue'
+// Cada icono por su ruta: importarlos de '@tabler/icons-vue' hace que Vite procese los más de 7000
+import IconBook from '@tabler/icons-vue/icons/IconBook'
+import IconBrandGmail from '@tabler/icons-vue/icons/IconBrandGmail'
+import IconBrandInstagram from '@tabler/icons-vue/icons/IconBrandInstagram'
+import IconBrandLinkedinFilled from '@tabler/icons-vue/icons/IconBrandLinkedinFilled'
+import IconBrandReddit from '@tabler/icons-vue/icons/IconBrandReddit'
+import IconBrandTiktokFilled from '@tabler/icons-vue/icons/IconBrandTiktokFilled'
+import IconBrandTwitterFilled from '@tabler/icons-vue/icons/IconBrandTwitterFilled'
+import IconCoffee from '@tabler/icons-vue/icons/IconCoffee'
+import IconFileCv from '@tabler/icons-vue/icons/IconFileCv'
+import type { Icon } from '@tabler/icons-vue'
 import { AtSign, Lock, Share2, UserRound, type LucideIcon } from '@lucide/vue'
 import type { Language } from '@/stores/language'
 import { CONTACT } from '@/utils/constants'
