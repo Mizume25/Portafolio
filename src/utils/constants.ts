@@ -132,6 +132,13 @@ export const CONTACT: NavItem[] = [
         active: false,
     },
     {
+        id: "youtube",
+        label: "Youtube",
+        icon: Network,
+        to: "https://www.youtube.com/channel/UCBTBF8nmkuechvbSflBp32A",
+        active: false,
+    },
+    {
         id: "goodreads",
         label: "Goodreads",
         icon: Network,

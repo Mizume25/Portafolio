@@ -6,6 +6,7 @@ import IconBrandLinkedinFilled from '@tabler/icons-vue/icons/IconBrandLinkedinFi
 import IconBrandReddit from '@tabler/icons-vue/icons/IconBrandReddit'
 import IconBrandTiktokFilled from '@tabler/icons-vue/icons/IconBrandTiktokFilled'
 import IconBrandTwitterFilled from '@tabler/icons-vue/icons/IconBrandTwitterFilled'
+import IconBrandYoutubeFilled from '@tabler/icons-vue/icons/IconBrandYoutubeFilled'
 import IconCoffee from '@tabler/icons-vue/icons/IconCoffee'
 import IconFileCv from '@tabler/icons-vue/icons/IconFileCv'
 import type { Icon } from '@tabler/icons-vue'
@@ -57,7 +58,7 @@ export const NETWORK_SECTIONS: NetworkSection[] = [
       {
         id: 'reddit',
         nombre: 'Reddit',
-        usuario: 'u/PositionSafe9905',
+        usuario: 'mi_zume',
         href: enlace('reddit'),
         logo: IconBrandReddit,
         marca: '#c23c00',
@@ -69,6 +70,14 @@ export const NETWORK_SECTIONS: NetworkSection[] = [
         href: enlace('tiktok'),
         logo: IconBrandTiktokFilled,
         marca: '#010101',
+      },
+      {
+        id: 'youtube',
+        nombre: 'YouTube',
+        usuario: '@mizumeblog',
+        href: enlace('youtube'),
+        logo: IconBrandYoutubeFilled,
+        marca: '#cc0000',
       },
       {
         id: 'linkedin',
