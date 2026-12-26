@@ -1,6 +1,6 @@
 
 import { reactive, markRaw } from 'vue';
-import { Turtle, Mail, GitBranchPlusIcon, BriefcaseBusiness, Code, CircleUser, Briefcase, FolderGit2, Layers, GitFork, type LucideIcon, DownloadCloud, Download, GraduationCap, Award } from '@lucide/vue';
+import { Turtle, Mail, GitBranchPlusIcon, BriefcaseBusiness, Code, CircleUser, Briefcase, FolderGit2, Layers, GitFork, type LucideIcon, DownloadCloud, Download, GraduationCap, Award, Network } from '@lucide/vue';
 import type { Language } from '@/stores/language';
 
 /** Constantes del portafolio */
@@ -64,13 +64,6 @@ export const NAV_MAIN = reactive<NavMainItem[]>([
 ])
 
 
-export const change = (id: string) => {
-    NAV_MAIN.forEach((p) => {
-        p.active = p.id === id;
-    })
-}
-
-
 
 /** Contacto */
 export const CONTACT: NavItem[] = [
@@ -103,7 +96,54 @@ export const CONTACT: NavItem[] = [
         to: "/cv/Gabriel_Junior_Nivicela_Masaco.pdf",
         active: false,
     },
+    {
+        id: "instagram",
+        label: "Instagram",
+        icon: Network,
+        to: "https://www.instagram.com/_mi_zume_/",
+        active: false,
+    },
+    {
+        id: "reddit",
+        label: "Reddit",
+        icon: Network,
+        to: "https://www.reddit.com/user/PositionSafe9905/",
+        active: false,
+    },
+    {
+        id: "tiktok",
+        label: "Tiktok",
+        icon: Network,
+        to: "https://www.tiktok.com/@mi_zume_",
+        active: false,
+    },
+    {
+        id: "ko-fi",
+        label: "Kofi",
+        icon: Network,
+        to: "https://ko-fi.com/mi_zume",
+        active: false,
+    },
+    {
+        id: "twitter",
+        label: "Twitter",
+        icon: Network,
+        to: "https://x.com/Mizume230193",
+        active: false,
+    },
+    {
+        id: "goodreads",
+        label: "Goodreads",
+        icon: Network,
+        to: "https://www.goodreads.com/mizume",
+        active: false,
+    },
 ]
+
+/** Los únicos que salen en la barra del portafolio. En /networks salen todos */
+const EN_PORTAFOLIO = ['mail', 'github', 'linkedin', 'cv'];
+
+export const CONTACT_PORTAFOLIO = CONTACT.filter((c) => EN_PORTAFOLIO.includes(c.id));
 
 
 export const BIO = {

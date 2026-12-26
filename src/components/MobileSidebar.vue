@@ -21,7 +21,7 @@
 
                 <!-- Nav de links -->
                 <nav class="flex flex-col gap-2">
-                    <a v-for="item in NAV_MAIN" :key="item.id" :href="item.to"
+                    <a v-for="item in items" :key="item.id" :href="item.to"
                         :class="[ITEM, item.active ? 'bg-nav-items/50 text-text' : 'bg-nav-items text-nav-text']"
                         :aria-current="item.active ? 'true' : undefined"
                         @click="go(item.id)">
@@ -44,12 +44,13 @@
 import { onBeforeUnmount, onMounted, ref } from 'vue';
 import { DialogClose, DialogContent, DialogOverlay, DialogPortal, DialogRoot, DialogTitle, DialogTrigger } from 'reka-ui';
 import { Menu, X } from '@lucide/vue';
-import { NAV_MAIN, change } from '@/utils/constants';
+import { useNav } from '@/composables/useNav';
 import { useLanguage } from '@/stores/language';
 import LanguageSwitch from './LanguageSwitch.vue';
 import ToogleDark from './ToogleDark.vue';
 
 const { lang } = useLanguage();
+const { items, change } = useNav();
 const open = ref(false);
 
 let navigating = false;

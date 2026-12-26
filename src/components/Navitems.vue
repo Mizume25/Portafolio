@@ -13,7 +13,7 @@
             <ToogleDark />
             <LanguageSwitch />
 
-            <a v-for="item in NAV_MAIN" :key="item.id" :href="item.to" @click="change(item.id)"
+            <a v-for="item in items" :key="item.id" :href="item.to" @click="change(item.id)"
                 class="fill-in enlarge-item group flex flex-row items-center justify-center lg:justify-start gap-2 w-12 lg:w-10 h-10 p-4 lg:ps-2 lg:pe-2 rounded-xl text-nav-text overflow-hidden ease-in-out duration-300 hover:w-auto"
                 :class="item.active ? 'bg-nav-items/50' : 'bg-nav-items'">
                 <component :is="item.icon" :size="20" class="shrink-0" />
@@ -27,13 +27,14 @@
 </template>
 
 <script setup lang="ts">
-import { NAV_MAIN, change } from '@/utils/constants';
+import { useNav } from '@/composables/useNav';
 import ToogleDark from './ToogleDark.vue';
 import LanguageSwitch from './LanguageSwitch.vue';
 import MobileSidebar from './MobileSidebar.vue';
 import { useLanguage } from '@/stores/language';
 
 const { lang } = useLanguage();
+const { items, change } = useNav();
 </script>
 
 <style>
